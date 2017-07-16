@@ -1,0 +1,6 @@
+* [Remind (Official)](https://www.roaringpenguin.com/products/remind)
+* [Remind (Repo)](http://git.roaringpenguin.com/Remind.git/)
+* [Remind (Man Page)](https://linux.die.net/man/1/remind)
+* [Linux.com (Tutorial)](https://www.linux.com/news/manage-your-time-remind)
+* [Linux Journal (Tutorial)](http://www.linuxjournal.com/article/3529)
+* [Lifehacker (Tutorial)](http://lifehacker.com/186661/geek-to-live--keep-your-calendar-in-plain-text-with-remind)
